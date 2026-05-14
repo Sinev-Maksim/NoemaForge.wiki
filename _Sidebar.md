@@ -1,12 +1,16 @@
 ﻿# NoemaForge Wiki
 
 - [[Home]]
-- [[How to start|How-to-start]]
-- [[Quickstart VM|Quickstart-VM]]
-- [[Setup modes|Setup-modes]]
-- [[Roadmap]]
-- [[Release notes|Release-notes]]
+- [[Project README|Project-README]]
+- [[Manifest]]
+- [[TODO]]
 - [[Changelog]]
-- [[Verification report|Verification-report]]
-
-## Wiki pages
+- [[Architecture]]
+- [[Policies]]
+- [[Operator guide|Operator-guide]]
+- [[Verification and audit|Verification-and-audit]]
+- [[Roadmap and TODO|Roadmap-and-TODO]]
+- [[Knowledge base|Knowledge-base]]
+- [[Developer notes|Developer-notes]]
+- [[Localized guides|Localized-guides]]
+- [[Prelaunch README|Prelaunch-README]]
