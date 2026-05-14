@@ -10,13 +10,6 @@ Merged source fragments: 59.
 
 ### NoemaForge Wiki Knowledge Base
 
-### NoemaForge 0.31.0 update
-
-This repository snapshot is current for NoemaForge `0.31.0`: GUI recovery/help compatibility, code-dev QA sub-team, and user test-case handoff are included.
-
-
-Version: 0.29.13 prelaunch/wiki merge.
-
 This wiki consolidates the attached research, current TODO/roadmap state, recovery context, and prelaunch tooling into a GitHub-friendly knowledge base.
 
 #### Entry points
@@ -31,16 +24,10 @@ This wiki consolidates the attached research, current TODO/roadmap state, recove
 
 #### Merge rule
 
-The wiki is not a replacement for raw research. Raw sources are preserved under `docs/research_sources/`. The wiki pages are normalized summaries intended for GitHub navigation, issue creation, and release planning.
-
-
-#### 0.29.14 additions
-
-This wiki now includes the second merge pass: public launch/marketing package, tool gap analysis, metrics and evaluation research, and an updated prelaunch tooling inventory.
+The wiki pages are normalized summaries intended for GitHub navigation, issue creation, and release planning.
 
 New pages:
 
-- [Public launch and marketing package](public/marketing-launch-package.md)
 - [Tool gap matrix and feature import backlog](tools/tool-gap-matrix.md)
 - [Evaluation metrics and observability](metrics/eval-observability-metrics-02914.md)
 - [Prelaunch tools README](prelaunch/prelaunch-tools-02914.md)
@@ -48,21 +35,19 @@ New pages:
 - [Trixie recovery operating rule](operations/trixie-recovery-operating-rule-02914.md)
 
 
-#### 0.31.0 additions
-
 - [Self-improvement test and telemetry loop](architecture/self-improvement-test-telemetry-loop.md)
 - [Testbench and regression metrics](metrics/testbench-and-regression-metrics.md)
 - [Self-improvement pipelines](pipelines/self-improvement-pipelines.md)
 - [Wiki incremental patch pipeline](pipelines/wiki-incremental-patch-pipeline.md)
 
-#### 0.31.0 self-improvement telemetry
+#### self-improvement telemetry
 
 - [Self-improvement architecture: test cases + telemetry + regression gates](architecture/self-improvement-test-telemetry.md)
 - [Self-test resource metrics](metrics/selftest-resource-metrics.md)
 - [Wiki incremental patch pipeline](pipelines/wiki-incremental-patch-pipeline.md)
 
 
-#### 0.31.0 additions
+####additions
 
 - GUI recovery / TTY Trixie fallback: `docs/GUI_RECOVERY_TTY_TRIXIE_0.31.0.md`
 - Code-dev QA sub-team: `docs/CODE_DEV_QA_SUBTEAM_0.31.0.md`
@@ -71,7 +56,7 @@ New pages:
 
 
 
-#### 0.31.10 live reboot stabilization
+####  live reboot stabilization
 
 - [x] Fix BootDoctor report write regression.
 - [x] Fix ToolProxy root preflight and SEL current-day segment permissions.
@@ -80,7 +65,7 @@ New pages:
 - [x] Fix version reporting from installed `/opt/noemaforge/VERSION`.
 - [ ] Complete post-reboot NoemaForge validation and archive logs as wiki patch.
 
-#### 0.31.12 additions
+#### additions
 
 - [Admin Console and Admin Routing](gui/admin-console-and-admin-routing-0.31.12.md)
 - [Model Evolution Control Plane](evolution/model-evolution-control-plane-0.31.12.md)
