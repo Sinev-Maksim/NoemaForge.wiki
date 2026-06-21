@@ -67,6 +67,7 @@
 - [calibration-abstention-data-centric-error-loop-0.31.21.alpha](governance--calibration-abstention-data-centric-error-loop-0.31.21.alpha)
 - [deep-research-integration-policy](governance--deep-research-integration-policy)
 - [mcp-a2a-zero-trust-extension-boundaries-0.31.21.alpha](governance--mcp-a2a-zero-trust-extension-boundaries-0.31.21.alpha)
+- [repository-hardening](governance--repository-hardening)
 
 **gui**
 - [admin-chat-locales-and-artifacts-0.31.13.alpha](gui--admin-chat-locales-and-artifacts-0.31.13.alpha)
@@ -86,6 +87,7 @@
 - [persona-portraits-and-dashboard-0.31.13.alpha](gui--persona-portraits-and-dashboard-0.31.13.alpha)
 - [persona-portraits-and-dashboard-0.31.13.alpha-patched1](gui--persona-portraits-and-dashboard-0.31.13.alpha-patched1)
 - [persona-portraits-and-dashboard-0.32.1](gui--persona-portraits-and-dashboard-0.32.1)
+- [pipeline-dashboard-0.33.0](gui--pipeline-dashboard-0.33.0)
 - [stateful-admin-gui-shell-0.31.13.alpha](gui--stateful-admin-gui-shell-0.31.13.alpha)
 - [stateful-admin-gui-shell-0.31.13.alpha-patched1](gui--stateful-admin-gui-shell-0.31.13.alpha-patched1)
 - [stateful-admin-gui-shell-0.32.1](gui--stateful-admin-gui-shell-0.32.1)
